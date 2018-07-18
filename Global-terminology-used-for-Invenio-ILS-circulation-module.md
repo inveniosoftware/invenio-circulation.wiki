@@ -1,3 +1,5 @@
+[Home page of the wiki](https://github.com/inveniosoftware/invenio-circulation/wiki)
+
 # Bibliographic entities
 
 * "document": the core bibliographic description, bringing together various items. The equivalent of the LRM manifestation (1, p. 25).
