@@ -1,0 +1,2 @@
+* [**Terminology**](https://github.com/inveniosoftware/invenio-circulation/wiki/Global-terminology-used-for-Invenio-ILS-circulation-module)
+* [**State chart**](https://github.com/rero/reroils-app/tree/master/documentation/circulation_statechart) (please consider the [loan oriented chart](https://github.com/rero/reroils-app/blob/master/documentation/circulation_statechart/circulation_loan_statechart.pdf))
