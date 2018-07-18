@@ -1,4 +1,4 @@
-[Home page of the wiki](https://github.com/inveniosoftware/invenio-circulation/wiki)
+[< Home page of the wiki](https://github.com/inveniosoftware/invenio-circulation/wiki)
 
 # Bibliographic entities
 
